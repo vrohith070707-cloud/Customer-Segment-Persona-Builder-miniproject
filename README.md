@@ -25,5 +25,5 @@ Marketing teams need actionable customer segments, personas, campaign offers, an
 - **Fair Marketing:** Promotional SMS copy avoids false urgency or misleading scarcity and enforces a strict 160-character cap.
 
 ## Live App Link
-- [Customer Segment Persona Builder](https://streamlit.app)
+- [Customer Segment Persona Builder][(https://streamlit.app](https://customer-segment-persona-builder-miniproject-kyzykbnuf2rgtz5fa.streamlit.app/))
 
